@@ -1,6 +1,6 @@
 (function () {
  const name = document.querySelector('.masthead__menu-item--lg > a');
- const photo = document.querySelector('.author__avatar img');
+ const photo = document.querySelector('.author__avatar-stage') || document.querySelector('.author__avatar img');
  if (!name || !photo) return;
  function fitName() {
   name.style.fontSize = '';
