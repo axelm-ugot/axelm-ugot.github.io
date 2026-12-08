@@ -450,7 +450,7 @@ a.supervisor-link:hover .external-link-arrow {transform: translate(1px,-1px);}
 .page__content .linked-paper .shared-paper-action {
  display: inline-flex;
  align-items: center;
- gap: .35em;
+ gap: .6em;
  grid-column: 2;
  grid-row: 2;
  justify-self: end;
