@@ -448,6 +448,9 @@ a.supervisor-link:hover .external-link-arrow {transform: translate(1px,-1px);}
 .page__content .linked-paper .shared-paper-link h3 {grid-column: 1 / -1; grid-row: 1;}
 .page__content .linked-paper .paper-authors {grid-column: 1; grid-row: 2;}
 .page__content .linked-paper .shared-paper-action {
+ display: inline-flex;
+ align-items: center;
+ gap: .35em;
  grid-column: 2;
  grid-row: 2;
  justify-self: end;
