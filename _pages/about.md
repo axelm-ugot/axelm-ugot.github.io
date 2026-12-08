@@ -52,7 +52,7 @@ homepage_styles: true
 
 <h2 id="cv" class="research-heading cv-heading" aria-label="CV">CV</h2>
 <article class="cv-card">
-<a href="https://axelm-ugot.github.io/files/CV_Axel_Malmcrona_.pdf" data-goatcounter-click="pdf-cv" data-goatcounter-title="Curriculum Vitae" data-goatcounter-no-session="1" target="_blank" rel="noopener noreferrer"><h3>Curriculum Vitae</h3><span class="cv-action">View CV</span></a>
+<a href="https://axelm-ugot.github.io/files/CV_Axel_Malmcrona_.pdf" data-goatcounter-click="pdf-cv" data-goatcounter-title="Curriculum Vitae" data-goatcounter-no-session="1" target="_blank" rel="noopener noreferrer"><h3>Curriculum Vitae</h3><span class="cv-action">View CV <i class="fas fa-file-pdf" aria-hidden="true"></i></span></a>
 <p>Last updated <time datetime="2026-12-02">2 December 2026</time></p>
 </article>
 
