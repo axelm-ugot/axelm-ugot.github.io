@@ -27,7 +27,8 @@ repository               : "axelm-ugot.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "axel.jpg"
+  avatar           : "axel-stage.jpg"
+  avatar_crop      : "stage"
   name             : ""
   pronouns         : "he/him/his"  
   bio              : "5th year PhD-student"
