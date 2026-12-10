@@ -528,4 +528,14 @@ html, body, .masthead, .masthead__inner-wrap, .greedy-nav, .greedy-nav button {b
 
 /* Give every paper card the height of the tallest card at this viewport. */
 .page__content .research-papers {display: grid; grid-auto-rows: 1fr;}
-.page__content .research-papers > .research-paper {align-content: start;}
+.page__content .research-papers > .research-paper {
+ grid-template-rows: auto minmax(min-content, 1fr);
+}
+.page__content .research-papers > .job-market-paper {padding-right: 1.25em;}
+@media (max-width: 600px) {
+ .page__content .research-papers > .research-paper {grid-template-rows: auto auto minmax(min-content, 1fr);}
+ .page__content .research-papers > .job-market-paper {
+  grid-template-rows: auto auto auto minmax(min-content, 1fr);
+  padding-right: 1em;
+ }
+}
