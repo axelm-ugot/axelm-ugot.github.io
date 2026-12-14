@@ -544,7 +544,7 @@ html, body, .masthead, .masthead__inner-wrap, .greedy-nav, .greedy-nav button {b
 .page__content #past-events .event-year {
  margin: 0 0 .8em;
  font-size: 1em;
- color: #ffd600;
+ color: inherit;
  text-decoration: underline #ffd600 2px;
  text-underline-offset: 4px;
 }
