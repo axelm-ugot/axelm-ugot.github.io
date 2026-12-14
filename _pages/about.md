@@ -35,6 +35,7 @@ homepage_styles: true
 <p>No upcoming events.</p>
 </div>
 <div id="past-events">
+<h3 class="event-year">2026</h3>
 <div class="event-entry">
 <p class="event-date"><time datetime="2026-12-09">9 December 2026</time></p>
 <h3>SNS Job Market 2026<span class="paper-subtitle">Meet Tomorrow’s Leading Economists</span></h3>
@@ -43,7 +44,7 @@ homepage_styles: true
 <a class="event-link" href="https://www.sns.se/en/events/sns-job-market-2026-meet-tomorrows-leading-economists" target="_blank" rel="noopener noreferrer">Event details</a>
 </div>
 <div class="event-entry">
-<p class="event-date"><time datetime="2026-11-12">12 November 2026</time> · Stockholm</p>
+<p class="event-date"><time datetime="2026-11-12">12 November 2026</time></p>
 <h3>Technology and Power<span class="paper-subtitle">Challenges for Modern Labour Markets</span></h3>
 <p>I joined a panel discussion on employer market power, wages and employment.</p>
 <p class="event-details">Zätasalen, ABF-huset, Sveavägen 41. Organised by <a class="organiser-link" href="https://arenagruppen.se/" target="_blank" rel="noopener noreferrer">Arenagruppen</a> and <a class="organiser-link" href="https://arenagruppen.se/produktivitetskommissionen/" target="_blank" rel="noopener noreferrer">Facken inom industrins produktivitetskommission</a>.</p>
@@ -56,7 +57,7 @@ homepage_styles: true
 <h2 id="cv" class="research-heading cv-heading" aria-label="CV">CV</h2>
 <article class="cv-card">
 <a href="https://axelm-ugot.github.io/files/CV_Axel_Malmcrona_.pdf" data-goatcounter-click="pdf-cv" data-goatcounter-title="Curriculum Vitae" data-goatcounter-no-session="1" target="_blank" rel="noopener noreferrer"><h3>Curriculum Vitae</h3><span class="cv-action">View CV {% include pdf-icon.html %}</span></a>
-<p>Last updated <time datetime="2026-12-02">2 December 2026</time></p>
+<p>Last updated <time datetime="2026-12-14">14 December 2026</time></p>
 </article>
 
 <p><small> © 2024 Axel Malmcrona. Powered by Jekyll &amp; AcademicPages, a fork of Minimal Mistakes.</small></p>

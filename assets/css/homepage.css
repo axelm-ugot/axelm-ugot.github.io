@@ -539,3 +539,12 @@ html, body, .masthead, .masthead__inner-wrap, .greedy-nav, .greedy-nav button {b
   padding-right: 1em;
  }
 }
+
+/* Year headings belong only to the past-event list. */
+.page__content #past-events .event-year {
+ margin: 0 0 .8em;
+ font-size: 1em;
+ color: #ffd600;
+ text-decoration: underline #ffd600 2px;
+ text-underline-offset: 4px;
+}
