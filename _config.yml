@@ -227,6 +227,10 @@ collections:
 
 # Defaults
 defaults:
+  - scope:
+      path: "projectfiles"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
